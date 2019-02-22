@@ -7,7 +7,7 @@ Welcome to the mg223hh1dv600 wiki! <br>
 **Quit:** to terminate the application, at any time type quit.<br><br>
 <br><br>
 <br>
-** look at the first page in the file mg223hh1dv600\src\projectPlanHangman.pdf to find diagrams and other assignment 2 handins **
+**look at the first page in the file mg223hh1dv600\src\projectPlanHangman.pdf to find diagrams and other assignment 2 handins**<br><br><br><br>
 **Timelog** is found in the file mg223hh1dv600\src\projectPlanHangman.pdf<br><br>
 **updated use case diagram** is found in the file mg223hh1dv600\src\projectPlanHangman.pdf<br><br>
 **fully dressed use case diagram** is found in the file mg223hh1dv600\src\projectPlanHangman.pdf<br><br>
